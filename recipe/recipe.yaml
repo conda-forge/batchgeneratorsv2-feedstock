@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: batchgeneratorsv2
-  version: "0.3.8"
+  version: "0.3.9"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/batchgeneratorsv2-${{ version }}.tar.gz
-  sha256: a919ae5f2f165878731b81db4503b58cbf98ffcc21bd4241a2967742b2f28bce
+  sha256: c269885fe74d8bd148935b3dfecbe415597acc25dc10c21196742d8a58700a4d
 
 build:
   number: 0
